@@ -1,0 +1,105 @@
+
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f1e6;
+    color: #333;
+}
+
+/* Banner principal */
+.banner {
+    background-color: #3f5f45;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    border-bottom: 5px solid #b5c99a;
+}
+
+.banner h1 {
+    margin: 0;
+    font-size: 40px;
+}
+
+/* Decoración del título */
+.banner h1::before {
+    content: "🍝 ";
+}
+
+.banner h1::after {
+    content: " 🍅";
+}
+
+.banner p {
+    font-size: 18px;
+}
+
+
+/* Contenido del menú */
+main {
+    width: 80%;
+    margin: 30px auto;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+
+/* Títulos de las secciones */
+h2 {
+    color: #3f5f45;
+    text-align: center;
+    border-bottom: 2px solid #8fa878;
+    padding-bottom: 8px;
+}
+
+/* Decoración de los títulos */
+h2::before {
+    content: "🍃 ";
+}
+
+h2::after {
+    content: " 🍃";
+}
+
+
+/* Platillos */
+.plato {
+    background-color: white;
+    padding: 15px 20px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border: 1px solid #d5d9c8;
+}
+
+
+/* Nombre de los platillos */
+.plato h3 {
+    margin-top: 0;
+    color: #5f7654;
+    font-size: 20px;
+}
+
+
+/* Descripción de los platillos */
+.plato p {
+    margin-bottom: 0;
+    line-height: 1.5;
+}
+
+
+/* Efecto al pasar el mouse */
+.plato:hover {
+    border-color: #8fa878;
+}
+
+
+/* Pie de página */
+footer {
+    background-color: #3f5f45;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
